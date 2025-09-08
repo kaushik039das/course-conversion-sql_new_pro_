@@ -10,25 +10,6 @@ It uses three tables:
 > ✅ This repo contains polished SQL, cohort analysis, time-windowed conversions, a funnel, KPIs, and data quality checks.
 
 ---
-
-## How to Run (MySQL 8+)
-
-1. Create DB and load sample data (from the provided dump):
-   ```sql
-   SOURCE data/00_raw_dump.sql;
-   ```
-
-2. (Optional) Recreate minimal schema from scratch:
-   ```sql
-   SOURCE sql/01_schema.sql;
-   ```
-
-3. Create analysis views and run queries:
-   ```sql
-   SOURCE sql/03_views.sql;
-   SOURCE sql/02_queries.sql;
-   ```
-
 ---
 
 ## What You'll Get
