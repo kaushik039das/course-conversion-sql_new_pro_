@@ -1,6 +1,6 @@
 # Calculating Free-to-Paid Conversion Rate with SQL (MySQL)
 
-A clean, resume-ready SQL analytics project that measures **free-to-paid conversion** for an online course platform.
+A SQL analytics project that measures **free-to-paid conversion** for an online course platform.
 It uses three tables:
 
 - `student_info(student_id, date_registered)` — registration events
@@ -82,15 +82,6 @@ student_info (student_id PK) ──< student_purchases (purchase_id PK, student_
 
 ---
 
-## Resume-Ready Highlights (Paste into Resume)
-
-- Built a **SQL analytics pipeline** in MySQL to measure **free→paid conversion** for a course platform.
-- Implemented **cohort analysis (7/30/90-day windows)**, **engagement→purchase funnel**, and **time-to-convert** distributions.
-- Authored **data quality checks** to detect temporal inconsistencies (purchases/engagement before registration).
-- Delivered **clean, modular SQL** (schema, views, queries) and reproducible steps.
-
----
-
 ## Files
 
 ```
@@ -104,9 +95,3 @@ README.md
 ```
 
 ---
-
-## Extending the Project
-
-- Add revenue info to `student_purchases` and compute **ARPPU**, **LTV**, **CAC payback**.
-- Add course-level dimension tables to analyze **conversion by course/topic**.
-- Integrate with BI (e.g., Power BI) via MySQL connector for dashboards.
